@@ -9,6 +9,16 @@ Requirements
 
 See [meta/main.yml](meta/main.yml)
 
+On Alpine and Arch Linux, `ansible.builtin.package` runs the
+`community.general.apk` and `community.general.pacman` modules. The
+`community.general` collection is not part of `ansible-core`; the `ansible`
+package includes it. If you install only `ansible-core`, install the
+collection before you run the role:
+
+```sh
+ansible-galaxy collection install community.general
+```
+
 Role Variables
 --------------
 
